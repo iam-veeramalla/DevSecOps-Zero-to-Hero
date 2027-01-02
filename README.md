@@ -106,3 +106,11 @@
 **Focus**: Bringing it all together and the DevSecOps Career Roadmap.
 
 Refer - https://github.com/iam-veeramalla/Jerney
+
+
+docker run -it \                                                                             SIGINT
+
+
+  -p 8080:8080 \
+  ghcr.io/zaproxy/zaproxy:stable \
+  zap-webswing.sh
